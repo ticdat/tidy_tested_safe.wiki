@@ -1,6 +1,6 @@
 **Tidy, Tested, Safe** is a catchphrase I invented while working for [Opex Analytics](https://www.linkedin.com/company/opex-analytics/). Part of my job requirement was to teach Industrial Engineering/Operations Research graduates to write "industrial code". The phrase "industrial code" was never explained to me, and thus I decided to study the coding practices as I found them and use my own judgement for how to best advocate for improvements. I eventually landed on the following three sentence summary.
 
-"Write normal Python. Automate the testing. Protect against dirty data." 
+_Write normal Python. Automate the testing. Protect against dirty data._
 
 To give a bit more detail, I expanded these points into the  "Tidy, Tested, Safe" outline.
 
