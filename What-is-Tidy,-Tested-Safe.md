@@ -1,6 +1,8 @@
-**Tidy, Tested, Safe** is a catchphrase I invented while working for [Opex Analytics](https://www.linkedin.com/company/opex-analytics/). Part of my job requirement was to teach Industrial Engineering/Operations Research graduates to write "industrial code". The phrase "industrial code" was never explained to me, and thus I decided to study the coding practices as I found them and use my own judgement for how to best advocate for improvements.  
+**Tidy, Tested, Safe** is a catchphrase I invented while working for [Opex Analytics](https://www.linkedin.com/company/opex-analytics/). Part of my job requirement was to teach Industrial Engineering/Operations Research graduates to write "industrial code". The phrase "industrial code" was never explained to me, and thus I decided to study the coding practices as I found them and use my own judgement for how to best advocate for improvements. I eventually landed on the following three sentence summary.
 
-The three sentence summary of my findings was "Write normal Python. Automate the testing. Protect against dirty data." To give a bit more detail, my TTS outline is below.
+"Write normal Python. Automate the testing. Protect against dirty data." 
+
+To give a bit more detail, I expanded these points into the  "Tidy, Tested, Safe" outline.
 
 * **Tidy** describes a variety of shortcomings involving organization and style.
   * Code not organized into modules. Code that requires more than one file not organized into a Python package. Common utility routines simply copied around from project to project, as opposed to being managed as a utility library.
