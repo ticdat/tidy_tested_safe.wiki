@@ -1,1 +1,1 @@
-**Tidy, Tested, Safe** is a catchphrase I invented when while working for [Opex Analytics](https://www.linkedin.com/company/opex-analytics/). 
+* [What is Tidy, Tested, Safe?](What-is-Tidy,-Tested-Safe).
