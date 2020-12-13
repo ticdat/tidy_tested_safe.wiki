@@ -1,1 +1,1 @@
-* [What is Tidy, Tested, Safe?](What-is-Tidy,-Tested-Safe).
+* [What is Tidy, Tested, Safe?](What-is-Tidy,-Tested-Safe)
