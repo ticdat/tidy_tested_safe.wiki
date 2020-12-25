@@ -14,4 +14,7 @@ Lets consider the 4 core values proclaimed by the [Agile Manifesto](https://agil
 
 **Responding to change over following a plan**
 
+In general, these are consistent with the core values of Tidy, Tested, Safe. Let me try to rephrase them.
+
+**We shouldn't argue about tools, because the Tidy, Tested, Safe guidance is for people who have already chosen Python.** If you want to argue Python versus R versus "tools that don't require programming", then let's just do that somewhere else.
 
