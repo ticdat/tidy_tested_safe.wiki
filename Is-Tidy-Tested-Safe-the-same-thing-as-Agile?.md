@@ -16,5 +16,7 @@ Lets consider the 4 core values proclaimed by the [Agile Manifesto](https://agil
 
 In general, these are consistent with the core values of Tidy, Tested, Safe. Let me try to rephrase them.
 
-**We shouldn't argue about tools, because the Tidy, Tested, Safe guidance is for people who have already chosen Python.** If you want to argue Python versus R versus "tools that don't require programming", then let's just do that somewhere else.
+**We shouldn't argue about tools, because the Tidy, Tested, Safe guidance is for people who have already chosen Python.** If you want to argue Python versus R versus "tools that don't require programming", then let's just do that somewhere else. My experience is that the best and brightest coming out of IEOR programs right now want to learn Python best practices, and apply them to their work in advanced analytics.
+
+**Readable code that implements low-defect software is more important than documentation**. Specifically questions like "What table and fields does it require? What are the data integrity rules when populating those tables and fields?" should be easily answered in two ways. First, by reading a clearly defined subsection of the code dedicated to the input data. Second, by playing around with sample input data sets and seeing what sort of integrity error messages are generated.
 
