@@ -4,7 +4,7 @@ _Write normal Python. Automate the tests. Protect against dirty data._
 
 To give a bit more detail, I expanded these points into the  "Tidy, Tested, Safe" outline.
 
-* **Tidy** describes a variety of shortcomings involving organization and style.
+* **Tidy** corrects a variety of shortcomings involving code organization and style.
   * Code not organized into modules. Code that requires more than one file not organized into a Python package. Common utility routines simply copied around from project to project, as opposed to being managed as a utility library.
   * No common template for how to organize files in Github. No common strategy for how to use branches. No use of Github labels and package `__version__` to reliably identify the version of the code released to users.
   * Python scripts that weren't based around functions. Failing to take advantage of situations where a normal Python command line interface, implemented via `if __name__ == "__main__"`, was obviously appropriate. 
