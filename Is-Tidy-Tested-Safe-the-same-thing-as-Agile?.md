@@ -3,3 +3,5 @@ One of the guiding principles of Tidy, Tested, Safe is this -
 _The traditional roles of "consultant" and "programmer" are blurring together into the new row of "Data Scientist". Agile is the most appropriate software methodology for managing this trend._
 
 At the risk of starting a religious war, [Agile](https://en.wikipedia.org/wiki/Agile_software_development) is the most important form of software methodology being used today. If it isn't the most popular, then it ought to be. Certainly most of the data scientists I have worked with are at least aware of Agile, and will give some indication that they prefer to work that way. However, when push comes to shove, even very talented people will often to do a much better job of participating in the daily scrum meeting then with building quality regression tests or designing a reasonable [MVP](https://en.wikipedia.org/wiki/Minimum_viable_product). Tidy, Tested Safe is my attempt to fill that skills gap, particularly with the IEOR community.
+
+Lets consider the 4 core values proclaimed by the [Agile Manifesto](https://agilemanifesto.org/)
