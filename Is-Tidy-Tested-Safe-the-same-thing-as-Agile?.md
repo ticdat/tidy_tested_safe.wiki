@@ -8,13 +8,13 @@ Lets consider the 4 core values proclaimed by the [Agile Manifesto](https://agil
 
 ### Agile : Individuals and interactions over processes and tools
 
-**TTS : Team hierarchies have flattened as languages and tools have democratized**
+**TTS : Team hierarchies have flattened as languages and tools have democratized.** The field of IEOR is sadly plagued by legacy technology. While they made sense at the time of creation, IEOR's [math modeling languages](https://www.linkedin.com/pulse/retire-five-grand-old-men-peter-cacioppi/?published=t) (with the sole exception of [AMPL](https://www.linkedin.com/pulse/building-pythonic-mips-ampl-peter-cacioppi/)) have served to create silos that impair the communication between data scientists and engineers. 
 
 ### Agile : Working software over comprehensive documentation
 
-**TTS : Readable code that implements low-defect software is more important than documentation**. Specifically questions like "What tables and fields does it require? What are the data integrity rules when populating those tables and fields?" should be easily answered in two ways. First, by reading a clearly defined subsection of the code dedicated to the input data. Second, by playing around with sample input data sets and seeing what sort of integrity error messages are generated. Supporting both of these techniques is far more important than actual documentation.
+**TTS : Readable code that implements low-defect software is more important than documentation.** Specifically questions like "What tables and fields does it require? What are the data integrity rules when populating those tables and fields?" should be easily answered in two ways. First, by reading a clearly defined subsection of the code dedicated to the input data. Second, by playing around with sample input data sets and seeing what sort of integrity error messages are generated. Supporting both of these techniques is far more important than actual documentation.
 
-### Agile : Customer collaboration over contract negotiation**
+### Agile : Customer collaboration over contract negotiation
 
 **TTS: The customer won't know exactly what the engine is supposed to do, and he probably isn't fully clear on what the input data is supposed to look like**. As a result, your MVP is obvious - a tool that does nothing but validate the input data. Even if the client won't directly play with such a limited tool, the client will surely give you sample data and you should validate this data before writing a single line of math code.
 
