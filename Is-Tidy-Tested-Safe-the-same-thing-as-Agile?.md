@@ -1,4 +1,4 @@
-The guiding principles of Tidy, Tested, Safe are as follows.
+The core inspiration for Tidy, Tested, Safe is as follows.
 
 _The traditional roles of "consultant" and "programmer" are blurring together into the new role of "Data Scientist". Agile is the most appropriate software methodology for managing this trend._
 
