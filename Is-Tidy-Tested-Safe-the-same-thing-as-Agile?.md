@@ -4,7 +4,7 @@ _The traditional roles of "consultant" and "programmer" are blurring together in
 
 At the risk of starting a religious war, [Agile](https://en.wikipedia.org/wiki/Agile_software_development) is the most important form of software methodology being used today. If it isn't the most popular, then it ought to be. Certainly most of the data scientists I have worked with are at least aware of Agile, and will give some indication that they prefer to work that way. However, when push comes to shove, even very talented people will often do a much better job of participating in the daily scrum meeting then they do with building quality regression tests or designing a reasonable [MVP](https://en.wikipedia.org/wiki/Minimum_viable_product). Tidy, Tested Safe is my attempt to fill that skills gap, particularly within the IEOR community.
 
-Lets consider the 4 core values proclaimed by the [Agile Manifesto](https://agilemanifesto.org/) and frame them within the context of Tidy, Tested, Safe.
+Let's consider the 4 core values proclaimed by the [Agile Manifesto](https://agilemanifesto.org/) and frame them within the context of Tidy, Tested, Safe.
 
 ### Agile : Individuals and interactions over processes and tools
 
