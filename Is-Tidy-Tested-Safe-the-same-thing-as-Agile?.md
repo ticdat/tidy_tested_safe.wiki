@@ -6,7 +6,9 @@ At the risk of starting a religious war, [Agile](https://en.wikipedia.org/wiki/A
 
 Lets consider the 4 core values proclaimed by the [Agile Manifesto](https://agilemanifesto.org/) and frame them within the context of Tidy, Tested, Safe.
 
-**Agile : Individuals and interactions over processes and tools**
+### Agile : Individuals and interactions over processes and tools**
+
+**TTS : Team hierarchies have flattened as languages and tools have democratized**
 
 **Working software over comprehensive documentation**
 
