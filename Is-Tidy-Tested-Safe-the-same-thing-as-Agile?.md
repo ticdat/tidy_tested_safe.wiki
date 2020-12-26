@@ -10,18 +10,20 @@ Lets consider the 4 core values proclaimed by the [Agile Manifesto](https://agil
 
 **TTS : Team hierarchies have flattened as languages and tools have democratized**
 
-**Working software over comprehensive documentation**
+### Agile : Working software over comprehensive documentation**
 
-**Customer collaboration over contract negotiation**
+** TTS : Readable code that implements low-defect software is more important than documentation**. Specifically questions like "What tables and fields does it require? What are the data integrity rules when populating those tables and fields?" should be easily answered in two ways. First, by reading a clearly defined subsection of the code dedicated to the input data. Second, by playing around with sample input data sets and seeing what sort of integrity error messages are generated. Supporting both of these techniques is far more important than actual documentation.
 
-**Responding to change over following a plan**
+### Agile : Customer collaboration over contract negotiation**
 
-In general, these are consistent with the core values of Tidy, Tested, Safe. Let me rephrase these four concepts as they apply to advanced analytics.
+** TTS: The customer won't know exactly what the engine is supposed to do, and he probably isn't fully clear on what the input data is supposed to look like**. As a result, your MVP is obvious - a tool that does nothing but validate the input data. Even if the client won't directly play with such a limited tool, the client will surely give you sample data and you should validate this data before writing a single line of math code.
 
-**Rather than argue about tools, we should insist on software engineering principles that are language agnostic.** If you want to argue Python versus R versus "tools that don't require programming", then let's just do that somewhere else. My experience is that the best and brightest coming out of IEOR programs right now want to learn Python best practices, and apply them to their work in advanced analytics. While `ticdat` is a useful library for achieving that immediate goal, the general guidance of Tidy, Tested, Safe will help you align Agile with IEOR in any programming language. _Aside - of the four core values of Agile, this first one is the least clear to me. Is it just saying "the most important thing is how people work with software"? If so, its a bit redundant with my other three points, but I can rewrite so my response is more on point._
+### Agile : Responding to change over following a plan
 
-**Readable code that implements low-defect software is more important than documentation**. Specifically questions like "What tables and fields does it require? What are the data integrity rules when populating those tables and fields?" should be easily answered in two ways. First, by reading a clearly defined subsection of the code dedicated to the input data. Second, by playing around with sample input data sets and seeing what sort of integrity error messages are generated. Supporting both of these techniques is far more important than actual documentation.
+**TTS: Once you can agree on the input data, then implement the mathematics in the most granular way possible**. Some features truly do require other features. But to the extent that logic allows, you should iterate as tightly as possible over the cycle of "add a feature, test a feature, seek client feedback". "Test a feature" must involve adding to your data test suite, so that you can be confident that new features, or changes to pre-existing features, don't change the solution results for data sets that ought to remain unaffected.
 
-**The customer won't know exactly what the engine is supposed to do, and he probably isn't fully clear on what the input data is supposed to look like**. As a result, your MVP is obvious - a tool that does nothing but validate the input data. Even if the client won't directly play with such a limited tool, the client will surely give you sample data and you should validate this data before writing a single line of math code.
 
-**Once you can agree on the input data, then implement the mathematics in the most granular way possible**. Some features truly do require other features. But to the extent that logic allows, you should iterate as tightly as possible over the cycle of "add a feature, test a feature, seek client feedback". "Test a feature" must involve adding to your data test suite, so that you can be confident that new features, or changes to pre-existing features, don't change the solution results for data sets that ought to remain unaffected.
+
+
+
+
