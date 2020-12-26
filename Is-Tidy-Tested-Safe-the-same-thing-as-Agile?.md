@@ -8,7 +8,7 @@ Lets consider the 4 core values proclaimed by the [Agile Manifesto](https://agil
 
 ### Agile : Individuals and interactions over processes and tools
 
-**TTS : Team hierarchies have flattened as languages and tools have democratized.** The field of IEOR is sadly plagued by legacy technology. While they made sense at the time of creation, IEOR's [math modeling languages](https://www.linkedin.com/pulse/retire-five-grand-old-men-peter-cacioppi/?published=t) (with the sole exception of [AMPL](https://www.linkedin.com/pulse/building-pythonic-mips-ampl-peter-cacioppi/)) have served to create silos that impair the communication between data scientists and engineers. 
+**TTS : Team hierarchies have flattened as languages and tools have democratized.** The field of IEOR is sadly plagued by legacy technology. While they made sense at the time of creation, IEOR's [math modeling languages](https://www.linkedin.com/pulse/retire-five-grand-old-men-peter-cacioppi/?published=t) (with the sole exception of [AMPL](https://www.linkedin.com/pulse/building-pythonic-mips-ampl-peter-cacioppi/)) are now "technology silos" that impair the communication between data scientists and engineers. 
 
 ### Agile : Working software over comprehensive documentation
 
