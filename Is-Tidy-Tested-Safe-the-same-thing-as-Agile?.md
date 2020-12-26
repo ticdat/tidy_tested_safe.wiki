@@ -14,7 +14,7 @@ Lets consider the 4 core values proclaimed by the [Agile Manifesto](https://agil
 
 **Responding to change over following a plan**
 
-In general, these are consistent with the core values of Tidy, Tested, Safe. Let me try to rephrase them.
+In general, these are consistent with the core values of Tidy, Tested, Safe. Let me rephrase these four concepts as they apply to advanced analytics.
 
 **We shouldn't argue about tools because everything under the [ticdat](https://github.com/ticdat) umbrella is for people who have already chosen Python.** If you want to argue Python versus R versus "tools that don't require programming", then let's just do that somewhere else. My experience is that the best and brightest coming out of IEOR programs right now want to learn Python best practices, and apply them to their work in advanced analytics. Moreover, the general guidance of Tidy, Tested, Safe will help you when you use other programming languages, since the goal is to align the IEOR problem space with the philosophy of Agile.
 
