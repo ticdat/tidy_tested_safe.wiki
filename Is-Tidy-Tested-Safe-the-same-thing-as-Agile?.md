@@ -6,11 +6,11 @@ At the risk of starting a religious war, [Agile](https://en.wikipedia.org/wiki/A
 
 Lets consider the 4 core values proclaimed by the [Agile Manifesto](https://agilemanifesto.org/) and frame them within the context of Tidy, Tested, Safe.
 
-### Agile : Individuals and interactions over processes and tools**
+### Agile : Individuals and interactions over processes and tools
 
 **TTS : Team hierarchies have flattened as languages and tools have democratized**
 
-### Agile : Working software over comprehensive documentation**
+### Agile : Working software over comprehensive documentation
 
 **TTS : Readable code that implements low-defect software is more important than documentation**. Specifically questions like "What tables and fields does it require? What are the data integrity rules when populating those tables and fields?" should be easily answered in two ways. First, by reading a clearly defined subsection of the code dedicated to the input data. Second, by playing around with sample input data sets and seeing what sort of integrity error messages are generated. Supporting both of these techniques is far more important than actual documentation.
 
