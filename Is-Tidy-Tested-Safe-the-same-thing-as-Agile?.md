@@ -12,7 +12,7 @@ Lets consider the 4 core values proclaimed by the [Agile Manifesto](https://agil
 
 ### Agile : Working software over comprehensive documentation
 
-**TTS : Readable code that implements idiot-proof software is more important than documentation.** Specifically questions like "What tables and fields does it require? What are the data integrity rules when populating those tables and fields?" should be easily answered in two ways. First, by reading a clearly defined subsection of the code dedicated to the input data. Second, by playing around with sample input data sets and seeing what sort of integrity error messages are generated. Supporting both of these techniques is far more important than actual documentation.
+**TTS : Readable code that implements idiot-proof software is more important than documentation.** Specifically questions like "What tables and fields does it require? What are the data integrity rules when populating those tables and fields?" should be easily answered in two ways. First, by reading a clearly defined subsection of the code dedicated to the input data. Second, by experimenting with sample input data sets and seeing what sort of integrity error messages are generated. Supporting both of these techniques is far more important than actual documentation.
 
 ### Agile : Customer collaboration over contract negotiation
 
