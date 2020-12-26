@@ -16,7 +16,7 @@ Let's consider the 4 core values proclaimed by the [Agile Manifesto](https://agi
 
 ### Agile : Customer collaboration over contract negotiation
 
-**TTS: The customer won't know exactly what the engine is supposed to do, and he probably isn't fully clear on what the input data is supposed to look like**. As a result, your MVP is obvious - a tool that does nothing but validate the input data. Even if the client won't directly play with such a limited tool, the client will surely give you sample data and you should validate this data before writing a single line of math code.
+**TTS: The customer won't know exactly what the engine is supposed to do, and he probably isn't fully clear on what the input data is supposed to look like**. As a result, your MVP is obvious - a tool that does nothing but validate the input data. It doesn't matter if the client directly interacts with the tool at this stage or not, since you only need to ask for  real world example data. You should validate this data before writing a single line of math code. Don't be upset, or even surprised, if you discover that the client's initial description of the input data doesn't align with the actual examples provided to you. Agile's emphasis on customer collaboration recognizes the need for a collaborative discovery process of the true requirements of the tool you're building, and that collaboration begins with the input data itself.   
 
 ### Agile : Responding to change over following a plan
 
