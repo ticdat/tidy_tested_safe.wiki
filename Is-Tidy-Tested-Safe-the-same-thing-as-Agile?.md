@@ -6,19 +6,19 @@ At the risk of starting a religious war, [Agile](https://en.wikipedia.org/wiki/A
 
 Let's consider the 4 core values proclaimed by the [Agile Manifesto](https://agilemanifesto.org/) and frame them within the context of Tidy, Tested, Safe.
 
-### Agile : Individuals and interactions over processes and tools
+### Agile: Individuals and interactions over processes and tools
 
-**TTS : Team hierarchies have flattened as languages and tools have democratized.** The field of IEOR is sadly plagued by legacy technology. While they made sense at the time of creation, IEOR's [math modeling languages](https://www.linkedin.com/pulse/retire-five-grand-old-men-peter-cacioppi/?published=t) (with the sole exception of [AMPL](https://www.linkedin.com/pulse/building-pythonic-mips-ampl-peter-cacioppi/)) are now "technology silos" that impair the communication between data scientists and engineers. Similarly, the app building tools serving the IEOR community often fail to play nicely with widely popular project collaboration tools like GitHub and BitBucket.  While I see many advantages in aligning IEOR with Python and Git, the most significant is removing the Tower-of-Babel communication barrier between teammates with different backgrounds and areas of expertise. When there is a shared consensus on basic technology, then the technology details fade into the background as individuals come together to form deeply collaborative and dynamic teams.
+**TTS: Team hierarchies have flattened as languages and tools have democratized.** The field of IEOR is sadly plagued by legacy technology. While they made sense at the time of creation, IEOR's [math modeling languages](https://www.linkedin.com/pulse/retire-five-grand-old-men-peter-cacioppi/?published=t) (with the sole exception of [AMPL](https://www.linkedin.com/pulse/building-pythonic-mips-ampl-peter-cacioppi/)) are now "technology silos" that impair the communication between data scientists and engineers. Similarly, the app building tools serving the IEOR community often fail to play nicely with widely popular project collaboration tools like GitHub and BitBucket.  While I see many advantages in aligning IEOR with Python and Git, the most significant is removing the Tower-of-Babel communication barrier between teammates with different backgrounds and areas of expertise. When there is a shared consensus on basic technology, then the technology details fade into the background as individuals come together to form deeply collaborative and dynamic teams.
 
-### Agile : Working software over comprehensive documentation
+### Agile: Working software over comprehensive documentation
 
 **TTS : Readable code that implements idiot-proof software is more important than documentation.** Specifically questions like "What tables and fields does it require? What are the data integrity rules when populating those tables and fields?" should be easily answered in two ways. First, by reading a clearly defined subsection of the code dedicated to the input data. Second, by experimenting with sample input data sets and seeing what sort of integrity error messages are generated. Supporting both of these techniques is far more important than actual documentation.
 
-### Agile : Customer collaboration over contract negotiation
+### Agile: Customer collaboration over contract negotiation
 
 **TTS: The customer won't know exactly what the engine is supposed to do, and he probably isn't fully clear on what the input data is supposed to look like**. As a result, your MVP is obvious - a tool that does nothing but validate the input data. It doesn't matter if the client directly interacts with the tool at this stage or not, since you only need to ask for  real world example data. You should validate this data before writing a single line of math code. Don't be upset, or even surprised, if you discover that the client's initial description of the input data doesn't align with the actual examples provided to you. Agile's emphasis on customer collaboration recognizes the need for a mutual discovery process of the true requirements of the tool you're building, and that collaboration begins with the input data itself.   
 
-### Agile : Responding to change over following a plan
+### Agile: Responding to change over following a plan
 
 **TTS: Once you can agree on the input data, then implement the mathematics in the most granular way possible**. Some features truly do require other features. But to the extent that logic allows, you should iterate as tightly as possible over the cycle of "add a feature, test a feature, seek client feedback". Bear in mind, it's critical that we don't introduce new bugs every time we respond to new information about client requirements. Thus, Agile requires us to update our regression testing code with every such iteration.
 
