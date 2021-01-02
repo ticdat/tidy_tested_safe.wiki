@@ -20,7 +20,7 @@ Let's consider the 4 core values proclaimed by the [Agile Manifesto](https://agi
 
 ### Agile: Responding to change over following a plan
 
-**TTS: Once you can agree on the input data, then implement the mathematics in the most granular way possible**. Some features truly do require other features. But to the extent that logic allows, you should iterate as tightly as possible over the cycle of "add a feature, test a feature, seek client feedback". Bear in mind, it's critical that we don't introduce new bugs every time we respond to new information about client requirements. Thus, Agile requires us to update our regression testing code with every such iteration.
+**TTS: Once you can agree on the input data, then implement the mathematics in the most granular way possible**. Some features truly do require other features. But to the extent that logic allows, you should iterate as tightly as possible over the cycle of "add a feature, test a feature, seek client feedback". Bear in mind, it's critical that we don't introduce new bugs every time we respond to new information about client requirements. Thus, Agile requires us to update our regression testing code with every such iteration. For that reason "test a feature" requires us to extend our test suite to validate new functionality, and to fully exercise this expanded test suite, to insure pre-existing functionality is not now broken.
 
 
 
