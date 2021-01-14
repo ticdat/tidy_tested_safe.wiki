@@ -4,4 +4,4 @@
   * [Being Tidy With GitHub.](Being-Tidy-With-Github)
   * [Being Tidy With Python.](Being-Tidy-With-Python)
 
-Hang out with on on the [ticdat slack](https://ticdat.slack.com/). There is a > #tidy_tested_safe channel
+Hang out with on on the [ticdat slack](https://ticdat.slack.com/). There is a `#tidy_tested_safe` channel. 
