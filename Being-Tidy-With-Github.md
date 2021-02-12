@@ -1,4 +1,5 @@
 Still needs to be fleshed out. The basic gist will be this.
 * Using Github properly is a bit of an art. Its great that data science is standardizing around Git the same way its standardizing around Python. However, like Python, Git can either be used well or badly, and its important to impose discipline in pursuit of the former.
 * The important thing is to maintain either one or two perpetual branches, but no more. 
-* There is also one, and only one, perpetual master branch. Under non-exceptional circumstances, 
+* There is also one, and only one, perpetual master branch. Under non-exceptional circumstances, customers only see coded that is a tagged release from the master branch. In other words, code that is never merged into master is never seen by the customer, and its very easy to cross reference a customer experience to a specific code commit.
+* Make branches freely, but also kill branches freely. Remember, the code, once committed to a perpetual branch, is now safely stored, and thus the branch that is merged from should be removed from the sake of tidiness.
