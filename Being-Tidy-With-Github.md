@@ -18,7 +18,7 @@ It is also very important that all releases be tagged, and that no two tags shar
 * If the engine is itself simple enough to be a single file, then it isn't strictly necessary to even have a package directory. In this case, the `engine.py` file would be at the top level of the repo directory, and a sibling to the `tests` directory.
 * **We will of course** have a package directory if the engine code is too big for one file. **We will of course** distribute all of the production code as part of the package in this case. 
 
-# Importing the package
+### Importing the package
 
 In my experience, it is helpful to make and manage a single .pth file when developing code this way. Your single, editable, .pth file will be placed in the standard installed package directory. When you wish to extend (or shrink) the number of Github-based codes you are developing, you will simply add or remove (or comment out) the list of repository directories in this .pth file. By. creating and editing just one .pth file you are very unlikely to damage your Python installation, while also very easily changing the packages that can be universally imported. 
 
