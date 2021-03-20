@@ -3,5 +3,7 @@
 * Keeping things tidy.
   * [Being Tidy With GitHub.](Being-Tidy-With-Github)
   * [Being Tidy With Python.](Being-Tidy-With-Python)
+* Testing your code responsibly.
+* Insuring the safety of your solve function.
 
 Hang out with on on the [ticdat slack](https://ticdat.slack.com/). There is a `#tidy_tested_safe` channel. 
