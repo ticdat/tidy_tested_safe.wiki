@@ -8,5 +8,8 @@ Are two perpetual branches need? No. A simpler one-perpetual branch strategy is 
  
 It is also very important that all releases be tagged, and that no two tags share the same `__version__` for the package. It doesn't really matter when or how the `__version__` is incremented, so long as the `__version__` of a given tag is consistent with the name of the tag itself. Of course, we are not barbarians... we will **never** deploy code to a client that isn't tagged for release. Unfortunately, it is not uncommon to encounter deployment tools (aka app building platforms) that encourage (or even require) an app developer to edit the app within the tool itself. Since such editing is not reflected in the tagged version of the source code, such functionality will in fact do active harm to your ability to troubleshoot client experiences.
 
+### Repository directory structure
+
+[This](https://docs.python-guide.org/writing/structure/) guide strikes me close to canonical. 
 
 
