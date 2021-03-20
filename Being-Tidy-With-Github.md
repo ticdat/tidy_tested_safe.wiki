@@ -20,7 +20,7 @@ It is also very important that all releases be tagged, and that no two tags shar
 
 ### Importing the package
 
-In my experience, it is helpful to make and manage a single .pth file when developing code with a tidy Github repo. Your single, editable, .pth file will be placed in the standard installed package directory. When you wish to extend (or shrink) the number of Github-based codes you are developing, you will simply add or remove (or comment out) the list of repository directories in this .pth file. By. creating and editing just one .pth file you are very unlikely to damage your Python installation, while also very easily changing the packages that can be universally imported. 
+In my experience, it is helpful to make and manage a single .pth file when developing code with a tidy Github repo. Your single, editable, .pth file will be placed in the standard package directory, alongside other .pth files which you will **never** edit. When you wish to extend (or shrink) the number of Github-based codes you are developing, you will simply add or remove (or comment out) the list of repository directories in this .pth file. By. creating and editing just one .pth file you are very unlikely to damage your Python installation, while also very easily changing the packages that can be universally imported. 
 
 A .whl file is a very easy thing to make for code built this way. A very simple `setup.py` file is all thats needed to make the a useful .whl file. The .whl file is used to distribute your Python packages to other developers who are pure consumers of your code. People collaborating with you on package development will of course clone the Github repo and use their own .pth file (or equivalent).
 
