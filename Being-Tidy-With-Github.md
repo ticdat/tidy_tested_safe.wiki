@@ -15,7 +15,7 @@ It is also very important that all releases be tagged, and that no two tags shar
 * I prefer markdown files (.md) to .rst files.
 * I think a docs section is not strictly needed, so long as the public components of your Python package have good docstrings, and you provide an examples directory with notebooks or short glue scripts that exercise your package. Any such example file should assume your package is findable via the Python path. 
   * Moreover, the tests section will contain a great many sample data sets, so you might be fine with neither a docs nor an examples directory. Bear in mind, a `ticdat` powered `solve` function contains quite a bit of programmatic self-documentation via the companion `input_schema` and `solution_schema` objects.
-* The tests section might be included inside the package directory itself (so long as doing so doesn't bloat the package noticeably).
+* The tests section might be included inside the package directory itself (so long as doing so doesn't bloat the package noticeably). This is a matter of taste, there is nothing wrong with making it a sibling to the package directory.
 * If the engine is itself simple enough to be a single file, then it isn't strictly necessary to even have a package directory. In this case, the `engine.py` file would be at the top level of the repo directory, and a sibling to the `tests` directory.
 * **We will of course** have a package directory if the engine code is too big for one file. **We will of course** distribute all of the production code as part of the package in this case. 
 
