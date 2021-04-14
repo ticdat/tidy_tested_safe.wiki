@@ -1,0 +1,1 @@
+Lawyers use document management system. [This](https://www.athennian.com/post/how-we-use-git-to-scale-automation-of-legal-documents) has some discussion on whether a gitbased system might be better. 
