@@ -17,3 +17,8 @@ Austin says
 The Hick's Rule
 
 > An analytical app should upload dirty data and then report on data integrity failures as part of the app functionality. An analytical app should not deliberately block the uploading of dirty data. 
+
+---
+
+[Test-driven development is double-entry bookkeeping.](https://twitter.com/CompSciFact/status/1384249205674237959)
+
