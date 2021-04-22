@@ -3,6 +3,12 @@ Hicks' Rule
 
 > An analytical app should upload dirty data and then report on data integrity failures as part of the app functionality. An analytical app should not deliberately block the uploading of dirty data. 
 
+Probably makes sense to go further and have a "Hicks hierarchy of analytical apps".
+1 App allows dirty data to be uploaded but fails to provide a data integrity report. "Just barfs" as Jason Judd described it. This is early stage Supply Chain Guru and all the non-ticdat apps built by Opex Analytics. 
+1 App doesn't allow dirty data to be uploaded but also fails to give rich error messages when user attempts to upload dirty data. This is the apps built with LLama.AI.
+1 App doesn't allow dirty data to be uploaded and provides rich error messages when user attempts to upload dirty data. This is Logic Net Plus and all the apps in the LogicTools family.
+1 App allows dirty data to be uploaded and provides a rich data integrity report. App typically blocks solve on dirty data, but that isn't really needed so long as the data integrity report is generated. This is mature Supply Chain Guru and ticdat-powered apps built for Opex Analytics.
+
 ----
 
 Anaconda as Baby Docker.
