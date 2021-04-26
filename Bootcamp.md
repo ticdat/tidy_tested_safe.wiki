@@ -1,0 +1,1 @@
+This is a placeholder page for the Tidy, Tested, Safe bootcamp. Details will be posted as they become available. 
