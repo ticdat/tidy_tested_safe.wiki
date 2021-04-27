@@ -7,4 +7,4 @@
 * Insuring the safety of your solve function.
 * [The Tidy Tested Safe Bootcamp](Bootcamp)
 
-Hang out with on on the [ticdat slack](https://ticdat.slack.com/). There is a `#tidy_tested_safe` channel. 
+Hang out on the [ticdat slack](https://ticdat.slack.com/). There is a `#tidy_tested_safe` channel. 
