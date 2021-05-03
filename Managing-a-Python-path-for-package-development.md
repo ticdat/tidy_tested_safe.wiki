@@ -17,7 +17,7 @@ Using a .pth file is my preferred method. The .pth file simply lists the repo di
 /Users/georgeforeman/src/tts_diet
 ```
 
-If the developer instead decided to test `tts_diet` against the version of `ticdat` installed from pypi, they could `pip install ticdat` and edit their .pth file look like this
+If the developer instead decided to test `tts_diet` against the version of `ticdat` installed from pypi, they could `pip install ticdat` and edit their .pth file to look like this
 
 ```
 #/Users/georgeforeman/src/ticdat
@@ -32,4 +32,17 @@ or like this
 (That is to say, the .pth file respects Python comments). 
 
 [This](https://stackoverflow.com/questions/122327/how-do-i-find-the-location-of-my-python-site-packages-directory) link describes the two locations (i.e. the two site-package directories) that Python searches for .pth files. There can be multiple .pth files in both directories.  It had been my practice to simply place a single, easily identified file in the global site-packages directory. (For example, a name like `georgeforman.pth` is easy to find). I would then edit this file as needed. That said, the per-user site packages directory is clearly the safer place for this file and this is the location I now use.
+
+### Edit the Python path
+
+### Troubleshooting ModuleNotFoundError
+
+Regardless of which path you use, you might encounter a `ModuleNotFoundError` error (or equivalently, a "No module named" message from the command line) that doesn't make sense. The troubleshooting here is 
+
+```
+import sys
+sys.path
+```
+
+This should be a list of directories. The **repo** directory (i.e. the parent directory of the package directory) needs to be in this list.
 
