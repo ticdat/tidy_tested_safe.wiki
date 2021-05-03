@@ -20,7 +20,7 @@ Using a .pth file is my preferred method. The .pth file simply lists the repo di
 If the developer instead decided to test `tts_diet` against the version of `ticdat` installed from pypi, they could `pip install ticdat` and edit their .pth file look like this
 
 ```
-# /Users/georgeforeman/src/ticdat
+#/Users/georgeforeman/src/ticdat
 /Users/georgeforeman/src/tts_diet
 ```
 
