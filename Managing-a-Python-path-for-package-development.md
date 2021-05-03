@@ -8,7 +8,7 @@ from anywhere in your file system. Similarly, you might need to be able to run t
 
 There are two approaches to solving this problem - use a .pth file or edit the PYTHONPATH environment variable. 
 
-Let's assume that by cloning `tts_diet` you have created the directory `/Users/georgeforeman/src/tts_diet`. To be clear, this is the **repo** directory. The package directory is itself a child of the repo directory. When you cloned `tts_diet`, you created it at  `/Users/georgeforeman/src/tts_diet/tts_diet`. For both methods we illustrate below, we want to extend the Python path to include the **repo** directory (and not the package directory). 
+Let's start by assuming that you have cloned `tts_diet` and created the directory `/Users/georgeforeman/src/tts_diet`. To be clear, this is the **repo** directory. The package directory is itself a child of the repo directory. When you cloned `tts_diet`, you created it at  `/Users/georgeforeman/src/tts_diet/tts_diet`. For both methods we illustrate below, we want to extend the Python path to include the **repo** directory (and not the package directory). 
 
 ### Use a .pth file
 
