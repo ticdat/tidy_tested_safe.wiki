@@ -6,4 +6,30 @@ python -m tts_diet -i input.xlsx -o output.xlsx
 
 from anywhere in your file system. Similarly, you might need to be able to run the unit tests (i.e. perhaps by launching the `test_tts_diet.py` file directly, or by incorporating it into a GUI like nose). You might also want to `import tts_diet` from a notebook. In general, even though `tts_diet` hasn't been installed from a .whl file or with pip, you want your Python environment to behave as if it had. 
 
-There are two approaches to solving this problem. Use a .pth file or edit the PYTHONPATH environment variable. Let's assume that by cloning `tts_diet` you have created the directory `/Users/georgeforeman/src/tts_diet`. To be clear, this is the **repo** directory. The package directory is itself a child of the repo directory. When you cloned `tts_diet`, you created it at  `/Users/georgeforeman/src/tts_diet/tts_diet`. For both method we illustrate below, would want to extend the Python path to include the **repo** directory (and not the package directory). 
+There are two approaches to solving this problem- use a .pth file or edit the PYTHONPATH environment variable. Let's assume that by cloning `tts_diet` you have created the directory `/Users/georgeforeman/src/tts_diet`. To be clear, this is the **repo** directory. The package directory is itself a child of the repo directory. When you cloned `tts_diet`, you created it at  `/Users/georgeforeman/src/tts_diet/tts_diet`. For both methods we illustrate below, we want to extend the Python path to include the **repo** directory (and not the package directory). 
+
+### Use a .pth file
+
+Using a .pth file is my preferred method. The .pth file simply lists the repo directories of all the packages under development. For example, a developer working on both `tts_diet` and `ticdat` could have a .pth file that looked like this
+
+```
+/Users/georgeforeman/src/ticdat
+/Users/georgeforeman/src/tts_diet
+```
+
+If the developer instead decided to test `tts_diet` against the version of `ticdat` installed from pypi, they could `pip install ticdat` and edit their .pth file look like this
+
+```
+# /Users/georgeforeman/src/ticdat
+/Users/georgeforeman/src/tts_diet
+```
+
+or like this
+
+```
+/Users/georgeforeman/src/tts_diet
+```
+(That is to say, the .pth file respects Python comments). 
+
+[This](https://stackoverflow.com/questions/122327/how-do-i-find-the-location-of-my-python-site-packages-directory) link describes the two locations (i.e. the two site-package directories) that Python looks to for for .pth files. There can be multiple .pth files in both directories.  It had been my practice to simply place a single, easily identified file in the global site-packages directory. (For example, a name like `georgeforman.pth` is easy to find). I would then edit this file as needed. That said, the per-user site packages directory is clearly the safer place for this file and this is the location I now use.
+
