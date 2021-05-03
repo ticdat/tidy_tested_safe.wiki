@@ -33,7 +33,14 @@ or like this
 
 [This](https://stackoverflow.com/questions/122327/how-do-i-find-the-location-of-my-python-site-packages-directory) link describes the two locations (i.e. the two site-package directories) that Python searches for .pth files. There can be multiple .pth files in both directories.  It had been my practice to simply place a single, easily identified file in the global site-packages directory. (For example, a name like `georgeforeman.pth` is easy to find). I would then edit this file as needed. That said, the per-user site packages directory is clearly the safer place for this file and this is the location I now use.
 
-### Edit the Python path
+### Set the PYTHONPATH
+
+There is optional environment variable called PYTHONPATH. For the case where a developer was simultaneously developing `ticdat` and `tts_diet` both, you would set it to be equal to the following.
+
+
+```
+/Users/georgeforeman/src/tts_diet:/Users/petercacioppi/src/ticdat
+```
 
 ### Troubleshooting ModuleNotFoundError
 
