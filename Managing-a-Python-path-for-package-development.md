@@ -35,7 +35,7 @@ or like this
 
 ### Set the PYTHONPATH
 
-There is optional environment variable called PYTHONPATH. For the case where a developer was simultaneously developing `ticdat` and `tts_diet` both, you would set it to be equal to the following.
+There is also an optional environment variable called PYTHONPATH. For the case where a developer was simultaneously developing `ticdat` and `tts_diet` both, you could set it to be equal to the following.
 
 This technique could be done in lieu of, or in addition to, the use of a .pth file.
 
