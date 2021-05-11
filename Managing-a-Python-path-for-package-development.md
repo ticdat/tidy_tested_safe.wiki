@@ -1,4 +1,4 @@
-A natural problem you need to address when you begin developing packages is how to insure your package can be universally imported with your local Python installation. Specifically, suppose you clone the `tts_diet` repo. To run it from the command line interface, you would need to be able to issue a command line command that looks like this
+A natural problem you need to address when you begin developing packages is how to ensure your package can be universally imported with your local Python installation. Specifically, suppose you clone the `tts_diet` repo. To run it from the command line interface, you would need to be able to issue a command line command that looks like this
 
 ```
 python -m tts_diet -i input.xlsx -o output.xlsx
