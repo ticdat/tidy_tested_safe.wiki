@@ -64,7 +64,7 @@ This tells us all of the packages that have been installed to `specialenv`. If w
 (specialenv) georgef@MacBook-Pro-George-Foreman ~ % pip3 freeze > requirements.txt
 ```
 
-If we want to create a new environment identical to `specialenv`, we can use the `requirements.txt` file.
+If we want to create a new environment identical to `specialenv`, we can use the `requirements.txt` file. For example, if we created another python environment `clonedspecialenv` via `conda create`, we can install the packages in `requirements.txt` by the following command:
 
 ```
 (specialenv) georgef@MacBook-Pro-George-Foreman ~ % conda activate clonedspecialenv
@@ -75,8 +75,10 @@ Now `clonedspecialenv` should be identical to `specialenv`.
 
 Finally, we can clean up any unused environments via the following commands. 
 
+```
 (clonedspecialenv) georgef@MacBook-Pro-George-Foreman ~ % conda activate base
 (base) georgef@MacBook-Pro-George-Foreman ~ % conda env remove --name clonedspecialenv
 (base) georgef@MacBook-Pro-George-Foreman ~ % conda env remove --name specialenv
+```
 
 ### Should your whl files actually install dependencies
