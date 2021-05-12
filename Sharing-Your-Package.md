@@ -46,7 +46,7 @@ base                     /opt/anaconda3
 specialenv            *  /opt/anaconda3/envs/specialenv
 ```
 
-We can install packages to this environment since it is **activate** with a pip command.
+We can install packages to this environment since it has been **activated** with a pip command.
 
 ```
 (specialenv) georgef@MacBook-Pro-George-Foreman ~ % pip install pandas
@@ -58,7 +58,7 @@ After pandas has been installed, we can observe all installed packages to `speci
 (specialenv) georgef@MacBook-Pro-George-Foreman ~ % pip3 freeze
 ```
 
-This tells us all of the packages that have been installed to `specialenv`. If we want to have someone else replicate our environment, we can give them a requirements.txt file, that specifies all the packages and versions your environment is using. The following command exports a `requirements.txt` to your working directory.
+This tells us all of the packages that have been installed to `specialenv`. If we want to have someone else replicate our environment, we can give them a `requirements.txt` file, that specifies all the packages and versions your environment is using. The following command exports a `requirements.txt` to your working directory.
 
 ```
 (specialenv) georgef@MacBook-Pro-George-Foreman ~ % pip3 freeze > requirements.txt
