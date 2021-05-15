@@ -1,3 +1,5 @@
+[All pairs shortest path](https://www.tutorialspoint.com/all-pairs-shortest-paths#:~:text=The%20all%20pair%20shortest%20path,other%20nodes%20in%20the%20graph) can be easily solved by a "no capacity" mutl-commodity network flow.
+ 
 ---
 Hicks' Rule
 
