@@ -35,7 +35,7 @@ ticdat==0.2.21
 
 and then did `pip install -r req_4.txt` while `base_2` was active. This worked, in as much as it did successfully install both `gurobipy` and `ticdat`. Still investigating the `diff` result between that and a virgin base. The diffs were something like this.
 ```
-diff req_5.txt req.txt
+diff req_6.txt req.txt
 ```
 
 ```
