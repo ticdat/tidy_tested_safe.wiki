@@ -33,9 +33,30 @@ gurobipy==9.1.2
 ticdat==0.2.21
 ```
 
-and then did `pip install -r req_4.txt` while `base_2` was active. This worked, in as much as it did successfully install both `gurobipy` and `ticdat`. Still investigating the `diff` result between that and a virgin base.
+and then did `pip install -r req_4.txt` while `base_2` was active. This worked, in as much as it did successfully install both `gurobipy` and `ticdat`. Still investigating the `diff` result between that and a virgin base. The diffs were something like this.
+```
+diff req_5.txt req.txt
+```
+
+```
+2a3
+> anaconda-navigator==2.0.3
+39a41,42
+> conda==4.10.1
+> conda-build==3.21.4
+42a46
+> conda-token @ file:///tmp/build/80754af9/conda-token_1620076980546/work
+67d70
+< gurobipy==9.1.2
+76d78
+< install==1.3.4
+223d224
+< ticdat==0.2.21
+```
 
 [Conda cheat sheet](https://docs.conda.io/projects/conda/en/4.6.0/_downloads/52a95608c49671267e40c689e0bc00ca/conda-cheatsheet.pdf).
+
+----
 
 ### Anaconda as the baby docker
 How to generate the `requirements.txt` file from Anaconda.
