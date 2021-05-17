@@ -5,6 +5,8 @@ conda create --clone base --name base_2
 ``` 
 creates a clone of the base environment.
 
+Is there a way to make a new pure base environment even after you've messed up the original base environment? 
+
 ### Anaconda as the baby docker
 How to generate the `requirements.txt` file from Anaconda.
 1. Ensure the desired anaconda environment (that you wish to share) is active 
