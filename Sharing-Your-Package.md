@@ -4,7 +4,7 @@ How to generate the `requirements.txt` file from Anaconda.
 1. Ensure the desired anaconda environment (that you wish to share) is active 
    - ```conda activate specialenv```
 2. Generate the `requirements.txt` file 
-   - ```pip3 freeze > requirements.txt```
+   - ```pip freeze > requirements.txt```
 
 How to use the `requirements.txt` 
 1. Ensure the anaconda environment that you want packages installed to is active 
