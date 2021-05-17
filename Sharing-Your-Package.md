@@ -1,11 +1,27 @@
-My workflow is different from Austin suggestion.
+----- 
+Notes from the May 17 2021 session
+
+```
+pip freeze > requirements.txt
+```
+
+Ran into [this](https://stackoverflow.com/questions/62885911/pip-freeze-creates-some-weird-path-instead-of-the-package-version) problem. Specifically, `alabaster @ file:///home/ktietz/src/ci/alabaster_1611921544520/work` and similar lines.
+
+We mostly addressed that problem by using 
+
+```
+pip list --format=freeze > requirements.txt
+```
+
+But that still created a headache (**need note on what the headache was**)
+
+We then switched gears, and decided the right way to double check that you can reproduce is to clean the anaconda base.
 
 ```
 conda create --clone base --name base_2
 ``` 
-creates a clone of the base environment.
 
-Is there a way to make a new pure base environment even after you've messed up the original base environment? 
+and then handroll a `requirements.txt` file to install on top of the base. (_Aside - Is there a way to make a new pure base environment even after you've messed up the original base environment?_)
 
 [Conda cheat sheet](https://docs.conda.io/projects/conda/en/4.6.0/_downloads/52a95608c49671267e40c689e0bc00ca/conda-cheatsheet.pdf).
 
