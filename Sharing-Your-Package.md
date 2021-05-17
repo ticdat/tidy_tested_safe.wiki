@@ -45,12 +45,12 @@ diff req_5.txt req.txt
 > conda==4.10.1
 > conda-build==3.21.4
 42a46
-> conda-token @ file:///tmp/build/80754af9/conda-token_1620076980546/work
+> conda-token==0.3.0
 67d70
 < gurobipy==9.1.2
 76d78
 < install==1.3.4
-223d224
+225d226
 < ticdat==0.2.21
 ```
 
