@@ -1,3 +1,9 @@
+My workflow is different from this.
+
+```
+conda create --clone base --name base_2
+``` 
+creates a clone of the base environment.
 
 ### Anaconda as the baby docker
 How to generate the `requirements.txt` file from Anaconda.
