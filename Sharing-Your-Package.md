@@ -1,4 +1,4 @@
-My workflow is different from this.
+My workflow is different from Austin suggestion.
 
 ```
 conda create --clone base --name base_2
@@ -6,6 +6,8 @@ conda create --clone base --name base_2
 creates a clone of the base environment.
 
 Is there a way to make a new pure base environment even after you've messed up the original base environment? 
+
+[Conda cheat sheet](https://docs.conda.io/projects/conda/en/4.6.0/_downloads/52a95608c49671267e40c689e0bc00ca/conda-cheatsheet.pdf).
 
 ### Anaconda as the baby docker
 How to generate the `requirements.txt` file from Anaconda.
