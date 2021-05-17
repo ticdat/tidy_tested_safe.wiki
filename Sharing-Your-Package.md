@@ -13,7 +13,11 @@ We mostly addressed that problem by using
 pip list --format=freeze > requirements.txt
 ```
 
-But that still created a headache (**need note on what the headache was**)
+But that still created a headache. Specifically
+
+```
+ERROR: Could not find a version that satisfies the requirement anaconda-client==1.7.2ERROR: No matching distribution found for anaconda-client==1.7.2
+```
 
 We then switched gears, and decided the right way to double check that you can reproduce is to clean the anaconda base.
 
