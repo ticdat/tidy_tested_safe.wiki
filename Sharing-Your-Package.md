@@ -27,6 +27,14 @@ conda create --clone base --name base_2
 
 and then handroll a `requirements.txt` file to install on top of the base. (_Aside - Is there a way to make a new pure base environment even after you've messed up the original base environment?_)
 
+So we hand created `req_4.txt` as 
+```
+gurobipy==9.1.2
+ticdat==0.2.21
+```
+
+and then did `pip install -r req_4.txt` while `base_2` was active. This worked, in as much as it did successfully install both `gurobipy` and `ticdat`. Still investigating the `diff` result between that and a virgin base.
+
 [Conda cheat sheet](https://docs.conda.io/projects/conda/en/4.6.0/_downloads/52a95608c49671267e40c689e0bc00ca/conda-cheatsheet.pdf).
 
 ### Anaconda as the baby docker
