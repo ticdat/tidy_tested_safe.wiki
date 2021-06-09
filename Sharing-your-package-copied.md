@@ -1,6 +1,6 @@
 **Temporary page** 
 
-So I can look at two things at one....
+So I can look at two things at once....
 
 ----
 
