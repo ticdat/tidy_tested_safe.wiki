@@ -8,7 +8,7 @@ As far as I can tell, Python packages fall into three general categories.
 
 ### Full disclosure - I'm a bit of a bozo in this area
 
-I've gotten by just fine taking the easy way out and following the first option. For  `ticdat` itself, `requirements.txt` isn't needed because I simply wrap `try/except` around imports that go past the Python Standard Library.  The proprietary packages that I've built for various employers were distributed amongst colleagues that were managed just fine by simply running the unit tests and troubleshooting whatever minor hiccups emerged. 
+By and large, I've gotten by taking the easy way out and following the first option. For `ticdat` itself, `requirements.txt` isn't needed because I simply wrap `try/except` around imports that go past the Python Standard Library.  The proprietary packages that I've built for various employers were distributed amongst colleagues that managed just fine by simply running the unit tests and troubleshooting whatever minor hiccups emerged. 
 
 That said, I don't want to be a role model for slipshod engineering. I freely admit I'd be a better engineer if `requirements.txt` was part of my muscle memory. [Robert Boscacci
 ](https://blog.usejournal.com/why-and-how-to-make-a-requirements-txt-f329c685181e) asks "What clown forgets to include a requirements.txt?", and he makes a lot of good points. If you want to be better than a clown like me, then you should take the `requirements.txt` file seriously.
