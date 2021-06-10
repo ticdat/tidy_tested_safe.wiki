@@ -38,7 +38,7 @@ At any rate, if you follow the [standard repo](https://docs.python-guide.org/wri
 ```
 install_requires=open('requirements.txt').readlines(),
 ```
-in the `setup` function call in `setup.py`. 
+in the `setup` function call in `setup.py`. The full documentation for the `setup` function is [here](https://setuptools.readthedocs.io/en/latest/references/keywords.html)
 
 ----
 
