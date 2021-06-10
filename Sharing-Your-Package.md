@@ -30,7 +30,7 @@ If you're not using `install_requires` in `setup.py` then you should make your `
 
 ### Incorporating requirements.txt into setup.py
 
-This is the technique that a package like `pandas` uses. If you `pip install pandas` then you will also install all of the `pandas` dependencies. It's up to you to decide whether or not manage dependencies this way - I have heard strong opinions on both sides. 
+This is the technique that a package like `pandas` uses. If you `pip install pandas` then you will also install all of the `pandas` dependencies. It's up to you to decide whether or not manage dependencies this way. I have heard strong opinions on both sides. 
 
 At any rate, if you follow the [standard repo](https://docs.python-guide.org/writing/structure/) format, then `requirements.txt` is easily incorporated by including the line 
 ```
