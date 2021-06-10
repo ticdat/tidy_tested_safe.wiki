@@ -38,10 +38,11 @@ install_requires=open('requirements.txt').readlines(),
 ```
 in the `setup` function call in `setup.py`. 
 
+----
 
 ### Austins Anaconda environment management walkthrough
 
-There is a lot of Anaconda documentation online, but Austin has done a nice job of demonstrating the basic steps.
+There is a lot of Anaconda documentation online, but Austin has done a nice job of demonstrating the basic steps. If the *Make a minimalist requirements.txt file* section above didn't have enough details for you, then read on.
 
 First test that anaconda has been installed by opening a terminal and verifying your anaconda version
 
