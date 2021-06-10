@@ -15,7 +15,9 @@ That said, I don't want to be a role model for slipshod engineering. I freely ad
 
 ### Make a minimalist requirements.txt file
 
-The next challenge is, how to suss out a minimalist `requirements.txt` file? As Robert says,  you could simply `pip freeze > requirements.txt`, but that would likely create a list far bigger than is truly needed. You want to make the least imposition possible to your fellow developers, and that means creating the smallest `requirements.txt` file that your package requires. Robert's technique here involves using the Anaconda environment manager. This is what I call the  "mini Docker" technique, as I see a lot of similarity between the Anaconda environment functionality and Docker OS virtualization, with the former having a much shorter learning curve. (Anaconda seems to see this similarity as well, as they now include functionality for creating Docker images.)
+The next challenge is, how to suss out a minimalist `requirements.txt` file? As Robert says,  you could simply `pip freeze > requirements.txt`, but that would likely create a list far bigger than is truly needed. You want to make the least imposition possible to your fellow developers, and that means creating the smallest `requirements.txt` file that your package requires. 
+
+Robert's (and also Austin's) technique here involves using the Anaconda environment manager. This is what I call the  "mini Docker" technique, as I see a lot of similarity between the Anaconda environment functionality and Docker OS virtualization, with the former having a much shorter learning curve. (Anaconda seems to see this similarity as well, as they now include functionality for creating Docker images.)
 
 At any rate, here are the steps for leveraging Anaconda to make a minimalist `requirements.txt` file.  
 
