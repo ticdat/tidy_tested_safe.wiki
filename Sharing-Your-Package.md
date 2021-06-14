@@ -28,7 +28,7 @@ At any rate, here are the steps for leveraging Anaconda to make a minimalist `re
 
 ### Using a requirements.txt file
 
-If you're not using `install_requires` in `setup.py` then you should make your `requirements.txt` file available to anyone who wish to use your package. Under this workflow, the `requirements.txt` is "runnable documentation". That is to say, a colleague could simply study it, and upgrade his Python environment appropriately. Or he could execute `pip install -r requirements.txt` and install all of the dependencies your package requires.
+If you're not using `install_requires` in `setup.py` then you should make your `requirements.txt` file available to anyone who wishes to use your package. Under this workflow, the `requirements.txt` is "runnable documentation". That is to say, a colleague could simply study it, and upgrade his Python environment appropriately. Or he could execute `pip install -r requirements.txt` and install all of the dependencies your package requires.
 
 ### Incorporating requirements.txt into setup.py
 
