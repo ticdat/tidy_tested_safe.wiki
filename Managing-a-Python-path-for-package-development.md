@@ -51,7 +51,7 @@ This technique could be done in lieu of, or in addition to, the use of a .pth fi
 
 ### Troubleshooting ModuleNotFoundError
 
-Regardless of which path you use, you might encounter a `ModuleNotFoundError` error (or equivalently, a "No module named" message from the command line) that doesn't make sense. The troubleshooting here is 
+Regardless of which path you use, you might encounter a confusing `ModuleNotFoundError` error (or equivalently, a "No module named" message from the command line). The troubleshooting here is 
 
 ```
 import sys
