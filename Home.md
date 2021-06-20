@@ -3,8 +3,8 @@
 * Keeping things tidy.
   * [Being Tidy With GitHub.](Being-Tidy-With-Github)
   * [Being Tidy With Python.](Being-Tidy-With-Python)
-* [Testing your code responsibly](Testing-Your-Code-Responsibly).
-* Insuring the safety of your solve function.
+* Testing your code responsibly (read my book!)
+* Insuring the safety of your solve function (read my book!)
 * [The Tidy Tested Safe Bootcamp](Bootcamp)
 
 Hang out on the [ticdat slack](https://ticdat.slack.com/). There is a `#tidy_tested_safe` channel. 
