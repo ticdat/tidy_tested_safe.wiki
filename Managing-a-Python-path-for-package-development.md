@@ -35,7 +35,7 @@ or like this
 
 [This](https://stackoverflow.com/questions/122327/how-do-i-find-the-location-of-my-python-site-packages-directory) link describes the two locations (i.e. the two site-package directories) that Python searches for .pth files. There can be multiple .pth files in both directories.  
 
-My recommendation is to create a single, easily identified file (For example, a name like `georgeforeman.pth` is easy to find). You can then easily find and edit this file as needed. The per-user site packages directory is clearly the safer place for this file. Specifically, I put my `georgeforeman.pth` file in the directory identified by 
+My recommendation is to create a single, easily identified file. For example, a name like `georgeforeman.pth` is easy to find. You can then easily locate and edit this file as needed. The per-user site packages directory is clearly the safer place for this file. Specifically, I put my `georgeforeman.pth` file in the directory identified by 
 
 ```
 python -m site --user-site
