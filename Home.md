@@ -5,8 +5,8 @@
 * Keeping things tidy.
   * [Being Tidy With GitHub.](Being-Tidy-With-Github)
   * [Being Tidy With Python.](Being-Tidy-With-Python)
-* Testing your code responsibly (read my book!)
-* Insuring the safety of your solve function (read my book!)
+* Testing your code responsibly (read my book! Chapter 5)
+* Insuring the safety of your solve function (read my book! )
 
 ## Supplemental material for my book.
 * [The Tidy Tested Safe Bootcamp Course](Bootcamp)
