@@ -1,0 +1,1 @@
+This is a FAQ for people who skipped chapters 2-9, and are now somewhat confused by chapter 10 and the [tts_scnd_course_files](https://github.com/ticdat/tidy_tested_safe/tree/main/tts_scnd_course_files).
