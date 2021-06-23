@@ -1,7 +1,7 @@
 This is a FAQ for people who skipped chapters 2-9, and are now somewhat confused by chapter 10 and the [tts_scnd_course_files](https://github.com/ticdat/tidy_tested_safe/tree/main/tts_scnd_course_files).
 
 * I need to understand `ticdat`? This `ticdat` package is mandatory for good IEOR Python programming?
-  * Well, yes and no. I certainly think organizing your code into a package based repository, validating it with unit testing, and bomb-proofing it against real world data integrity problems **is** a pre-requisite for good Python programming. Within the context of IEOR, I find `ticdat` to be useful for achieving that goal, and thus the book and course rely on `ticdat`. But you can hand roll the convenience functions of `ticdat`, or even invent your own version of `ticdat`, if you prefer... please don't worry about hurting my feelings.
+  * Well, yes and no. I certainly think organizing your code into a package based repository, validating it with unit testing, and bomb-proofing it against real world data integrity problems **is** a pre-requisite for good Python programming. Within the context of IEOR, I find `ticdat` to be useful for achieving that goal, and thus the book and course rely on `ticdat`. But you can hand roll the logic of `ticdat` into your own functions, or even invent your own version of `ticdat`, if you prefer... please don't worry about hurting my feelings.
 * I need to use GitHub? I need to make releases on GitHub? 
   * 40 million users and growing. Yes, you will likely need to use GitHub at some point in your career. It's better for everyone if you practice using it in a reasonably professional way now, before you get your hands on live ammo.
 * I need to make a Python package? 
