@@ -9,7 +9,7 @@
 * Insuring the safety of your solve function (read my book!)
 
 ## Supplemental material for my book.
-* [The Tidy Tested Safe Bootcamp](Bootcamp)
+* [The Tidy Tested Safe Bootcamp Course](Bootcamp)
 * [Manage the local Python environment when developing a package](Managing-a-Python-path-for-package-development) 
 
 
