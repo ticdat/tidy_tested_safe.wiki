@@ -13,6 +13,8 @@
 * [Manage the local Python environment when developing a package](Managing-a-Python-path-for-package-development) 
 * [Managing the requirements of sharing the package you built](Sharing-Your-Package). 
   * This is answers the question of "why are you ignoring the requirements.txt file?"
+* [I skipped chapters 2-9, went straight to Chapter 10, and now I'm confused](Tidy-Tested-Safe-Recap).
+  * Alternately, you might have skimmed 2-9, or read them a long time ago, or just enjoy my writing :)
 
 
 Hang out on the [ticdat slack](https://ticdat.slack.com/). There is a `#tidy_tested_safe` channel. 
