@@ -14,7 +14,7 @@ The two perpetual branch protocol I have used the most is nearly identical to  t
 
 ### Repository directory structure
 
-[This](https://docs.python-guide.org/writing/structure/) guide strikes me close to canonical. Here are some notes on how you might tweak this structure.
+[This](https://docs.python-guide.org/writing/structure/) guide strikes me as close to canonical. Here are some notes on how you might tweak this structure.
 
 * I prefer markdown files (.md) to .rst files.
 * I think a docs section is not strictly needed, so long as the public components of your Python package have good docstrings, and you provide an examples directory with notebooks or short glue scripts that exercise your package. Any such example file should assume your package is findable via the Python path. 
