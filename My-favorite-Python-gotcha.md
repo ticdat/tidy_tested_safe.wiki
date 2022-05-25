@@ -9,8 +9,8 @@ In [2]: for i in range(1, 11):
 
 In [3]: good_funcs = []
 
-In [4]: for i in range(1, 11):
-   ...:     good_funcs.append((lambda _ : lambda : _)(i))
+In [4]: for j in range(1, 11):
+   ...:     good_funcs.append((lambda _ : lambda : _)(j))
    ...:     
 
 In [5]: {f() for f in bad_funcs}
