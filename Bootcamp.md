@@ -4,4 +4,4 @@ There are currently two app-deployment platforms that can support `ticdat` and t
 * Roundoff
 * [MIP Wise](https://www.mipwise.com/)
 
-For the former, contact @pjcpjc. 
+For the former, contact [pjcpjc](https://github.com/pjcpjc). 
