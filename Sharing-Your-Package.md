@@ -118,7 +118,7 @@ Finally, we can clean up any unused environments via the following commands.
 
 Also `curl http://cheat.sh/conda-create` and `curl http://cheat.sh/conda `
 
-Finally, `mamba` is a [drop-in conda replacement](https://mamba.readthedocs.io/en/latest/user_guide/mamba.html).
+Finally, `mamba` is a [drop-in conda replacement](https://mamba.readthedocs.io/en/latest/user_guide/mamba.html) that runs faster. Use `conda` to install `mamba`, then just run `mamba` forever.
 
 
 
