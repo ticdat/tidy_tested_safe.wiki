@@ -116,6 +116,10 @@ Finally, we can clean up any unused environments via the following commands.
 
 [Here](https://twitter.com/rasbt/status/1541425752750579713/photo/1) is a nice cheatsheet that might also be helpful.
 
+Also `curl http://cheat.sh/conda-create` and `curl http://cheat.sh/conda `
+
+Finally, `mamba` is a [drop-in conda replacement](https://mamba.readthedocs.io/en/latest/user_guide/mamba.html).
+
 
 
 
