@@ -112,6 +112,9 @@ Finally, we can clean up any unused environments via the following commands.
 ```
 
 
+----
+
+[Here](https://twitter.com/rasbt/status/1541425752750579713/photo/1) is a nice cheatsheet that might also be helpful.
 
 
 
