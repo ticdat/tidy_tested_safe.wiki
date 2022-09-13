@@ -41,6 +41,8 @@ My recommendation is to create a single, easily identified file. For example, a 
 python -m site --user-site
 ```
 
+If the directory identified by this command doesn't exist, just go ahead and create it (to include creating parent directories as needed).
+
 ### Set the PYTHONPATH
 
 There is also an optional environment variable called PYTHONPATH. For the case where a developer was simultaneously developing `ticdat` and `tts_diet` both, you could set it to be equal to the following.
