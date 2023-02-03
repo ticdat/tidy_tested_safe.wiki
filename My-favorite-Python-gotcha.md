@@ -1,4 +1,4 @@
-I love anonymous functions and closures, but since Python is a multi-paradigm language, there is a danger to combining them with looping variables.
+I love anonymous functions and closures, but since Python is a multi-paradigm language, there is danger when combining them with looping variables.
 
 ```
 In [1]: bad_funcs = []
