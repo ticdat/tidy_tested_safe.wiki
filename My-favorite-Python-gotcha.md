@@ -1,4 +1,4 @@
-This has nothing in particular to do with `ticdat`. I just want to add this gotcha to one of my public wiki's somewhere. This one trips me up once a year or so, since I love anonymous functions and closures.
+I love anonymous functions and closures, but since Python is a multi-paradigm language, there is a danger to combining them with looping variables.
 
 ```
 In [1]: bad_funcs = []
