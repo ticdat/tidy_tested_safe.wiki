@@ -20,7 +20,7 @@ In [6]: {f() for f in good_funcs}
 Out[6]: {1, 2, 3, 4, 5, 6, 7, 8, 9, 10}
 ```
 
-For me, this often comes up when building very similar row predicates that are passed to ``add_data_row_predicate`. 
+What does this have to do with `ticdat`? In my code, this often comes up when using looping variables to create similar functions that are then passed to `add_data_row_predicate`. 
 
 ```
 for f in ['Field One', 'Field Two']:
