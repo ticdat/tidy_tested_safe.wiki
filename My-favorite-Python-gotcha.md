@@ -28,7 +28,7 @@ for f in ['Field One', 'Field Two']:
     predicate=lambda row : some_sophisticated_value_check(row[f]))
 ```
 
-What will happen here is that only "Field Two" will end up being checked. The `lambda` associated with "Check for Field One" will reference "Field Two" when it refers to `f`. (For the exact same reason that `{f() for f in bad_funcs} == {10}`.
+What will happen here is that only "Field Two" will end up being checked. The `lambda` associated with "Check for Field One" will reference "Field Two" when it refers to `f`. (For the exact same reason that `{f() for f in bad_funcs} == {10}`).
 
 To fix this, you just need another level of lambda abstraction, similar to the `good_funcs` fix.
 
