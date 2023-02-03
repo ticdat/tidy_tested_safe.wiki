@@ -35,5 +35,5 @@ To fix this, you just need another level of lambda abstraction, similar to the `
 ```
 for f in ['Field One', 'Field Two']:
     input_schema.add_data_row_predicate("the_table", predicate_name=f"Check for {f}",
-    predicate=(lambda: lambda row : some_sophisticated_value_check(row[f]))())
+    predicate=(lambda _f: lambda row : some_sophisticated_value_check(row[_f]))(f))
 ```
