@@ -2,6 +2,8 @@
 
 It's available for Decision Spot employees. Go to Foresta Q+A > Files and look for `Tidy_Tested_Safe_Book.pdf`
 
+**Why isn't it publicly available?** Early readers said it was controversial. Sorry. DSpoters only for the foreseeable future.
+
 ## Teasers for my (free) book.
 
 * [What is Tidy, Tested, Safe?](What-is-Tidy,-Tested,-Safe%3F)
