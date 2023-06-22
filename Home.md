@@ -1,6 +1,6 @@
 ## Where is the book?
 
-It's available for Decision Spot employees. Go to Foresta Q+A > Files and look for Tidy_Tested_Safe_Book.pdf
+It's available for Decision Spot employees. Go to Foresta Q+A > Files and look for `Tidy_Tested_Safe_Book.pdf`
 
 ## Teasers for my (free) book.
 
