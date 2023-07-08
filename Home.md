@@ -1,6 +1,6 @@
 ## Where is the book?
 
-It's [here](https://github.com/ticdat/tidy_tested_safe/blob/main/Tidy_Tested_Safe_Book.pdf)
+It's [here](https://github.com/ticdat/tidy_tested_safe/blob/main/Tidy_Tested_Safe_Book.pdf).
 
 ## Where is the course?
 
