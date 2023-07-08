@@ -1,8 +1,10 @@
 ## Where is the book?
 
-It's available for Decision Spot employees. Go to Foresta Q+A > Files and look for `Tidy_Tested_Safe_Book.pdf`
+It's [here](https://github.com/ticdat/tidy_tested_safe/blob/main/Tidy_Tested_Safe_Book.pdf)
 
-**Why isn't it publicly available?** Early readers said it was controversial. Sorry. DSpoters only for the foreseeable future.
+## Where is the course?
+
+It's in the [book](https://github.com/ticdat/tidy_tested_safe/blob/main/Tidy_Tested_Safe_Book.pdf). The supplemental course materials are in this repo.
 
 ## Teasers for my (free) book.
 
