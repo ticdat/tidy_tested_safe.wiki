@@ -4,7 +4,7 @@ It's [here](https://github.com/ticdat/tidy_tested_safe/blob/main/Tidy_Tested_Saf
 
 ## Where is the course?
 
-It's in the [book](https://github.com/ticdat/tidy_tested_safe/blob/main/Tidy_Tested_Safe_Book.pdf). The supplemental course materials are in this repo. [This](Tidy-Tested-Safe-Recap) page is for people who won't want to read the entire book, and instead, just jump straight to the TTS course.
+It's in the [book](https://github.com/ticdat/tidy_tested_safe/blob/main/Tidy_Tested_Safe_Book.pdf). The supplemental course materials are in this repo. [This](Tidy-Tested-Safe-Recap) page is for people who don't want to read the entire book, and instead, just jump straight to the TTS course.
 
 ## Teasers for my (free) book.
 
