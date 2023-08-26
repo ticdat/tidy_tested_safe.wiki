@@ -15,7 +15,7 @@ That said, I don't want to be a role model for slipshod engineering. I freely ad
 
 ### Foresta is a "No requirements.txt file, no problem" platform.
 
-If you are deploying on Foresta the requirements.txt file will be ignored from the app upload button. If you are using the .whl file upload button to enhance the background packages on the Foresta server, your requirements.txt file might end up doing more harm then good by making server changes that are poorly tested. As a rule of thumb, for Foresta deployment, skipping the requirements.txt file is fine. 
+If you are deploying on Foresta the requirements.txt file will be ignored by the app upload button. If you are using the .whl file upload button to enhance the background packages on the Foresta server, your requirements.txt file might end up doing more harm then good by making server changes that are poorly tested. As a rule of thumb, for Foresta deployment, skipping the requirements.txt file is fine. 
 
 ### Make a minimalist requirements.txt file
 
