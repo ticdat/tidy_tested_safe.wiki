@@ -13,6 +13,10 @@ By and large, I've gotten by taking the easy way out and followed the first opti
 That said, I don't want to be a role model for slipshod engineering. I freely admit I'd be a better engineer if `requirements.txt` was part of my muscle memory. [Robert Boscacci
 ](https://blog.usejournal.com/why-and-how-to-make-a-requirements-txt-f329c685181e) asks "What clown forgets to include a requirements.txt?".  I prefer "within arms length of software engineering best practices" to "clown", but Robert does make a lot of good points. If need be, I certainly can create a proper `requirements.txt`, simply by following the methodology I share below.
 
+### Foresta is a "No requirements.txt file, no problem" platform.
+
+If you are deploying on Foresta the requirements.txt file will be ignored from the app upload button. If you are using the .whl file upload button to enhance the background packages on the Foresta server, your requirements.txt file might end up doing more harm then good by making server changes that are poorly tested. As a rule of thumb, for Foresta deployment, skipping the requirements.txt file is fine. 
+
 ### Make a minimalist requirements.txt file
 
 The next challenge is, how to suss out a minimalist `requirements.txt` file? As Robert says,  you could simply `pip freeze > requirements.txt`, but that would likely create a list far bigger than is truly needed. You want to make the least imposition possible to your fellow developers, and that means creating the smallest `requirements.txt` file that your package requires. 
