@@ -1,4 +1,4 @@
-_Note: This guide shows older but still valid methods (.pth files and PYTHONPATH) for making local code importable. Modern best practices often rely on pip install -e . and a pyproject.toml file. Keep that in mind if you’re looking for the latest recommended workflow._
+_Note: This guide shows older but still valid methods (.pth files and PYTHONPATH) for making local code importable. Modern best practices often rely on pip install -e . (potentially alongside a pyproject.toml for packaging) rather than manual path adjustments._
 
 A natural problem you need to address when you begin developing packages is how to ensure your package can be universally imported with your local Python installation. Specifically, suppose you clone the `tts_diet` repo. To run it from the command line interface, you would need to be able to issue a command line command that looks like this
 
