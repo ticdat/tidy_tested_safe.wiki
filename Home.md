@@ -22,7 +22,7 @@ It's in the [book](https://github.com/ticdat/tidy_tested_safe/blob/main/Tidy_Tes
 * [The Tidy Tested Safe Bootcamp Course](Bootcamp)
 * [Manage the local Python environment when developing a package](Managing-a-Python-path-for-package-development) 
 * [Managing the requirements of the package you built](Sharing-Your-Package). 
-  * This is answers the question of "why are you ignoring the requirements.txt file?"
+  * I.e. "what about requirements.txt?"
 * [I skipped chapters 2-9, went straight to Chapter 10, and now I'm confused](Tidy-Tested-Safe-Recap).
   * Alternately, you might have skimmed 2-9, or read them a long time ago, or just enjoy my writing :)
 
