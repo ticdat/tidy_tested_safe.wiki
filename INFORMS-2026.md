@@ -6,3 +6,5 @@ Examples of productionized repos are [here](https://github.com/ticdat/tts_diet),
 
 Single file examples are all under [text](https://github.com/ticdat/ticdat/tree/master/examples). I use single file examples as a convenience. It's easy to create a productionized repo from an `import` friendly like [this](https://github.com/ticdat/ticdat/blob/master/examples/gurobipy/diet/diet.py).
 
+[Here](https://github.com/ticdat/ticdat/blob/master/examples/expert_section/notebooks/enhancing_gurobi_optimods_with_ticdat.ipynb) is the notebook critical of `gurobi_optimods` (love = perpetual criticism).  
+
