@@ -8,3 +8,5 @@ Single file examples are all under [text](https://github.com/ticdat/ticdat/tree/
 
 [Here](https://github.com/ticdat/ticdat/blob/master/examples/expert_section/notebooks/enhancing_gurobi_optimods_with_ticdat.ipynb) is the notebook critical of `gurobi_optimods` (love = perpetual criticism).  
 
+Feel free to use the [issues](https://github.com/ticdat/tidy_tested_safe/issues) of this repo to leave public questions. I'll tag them and leave them up for a while.
+
