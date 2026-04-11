@@ -4,5 +4,5 @@ Here is the [original](https://docs.google.com/presentation/d/1rcwtWfTE8_zJzURXu
 
 Examples of productionized repos are [here](https://github.com/ticdat/tts_diet), [here](https://github.com/ticdat/tts_netflow_a) and [here](https://github.com/ticdat/tts_netflow_b).
 
-Single file examples are all under [text](https://github.com/ticdat/ticdat/tree/master/examples). I use single file examples as a convenience. It's easy to create a productionized repo from an `import` friendly like [text](https://github.com/ticdat/ticdat/blob/master/examples/gurobipy/diet/diet.py).
+Single file examples are all under [text](https://github.com/ticdat/ticdat/tree/master/examples). I use single file examples as a convenience. It's easy to create a productionized repo from an `import` friendly like [this](https://github.com/ticdat/ticdat/blob/master/examples/gurobipy/diet/diet.py).
 
