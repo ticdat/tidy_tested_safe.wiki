@@ -4,7 +4,11 @@ Here is the [original](https://docs.google.com/presentation/d/1rcwtWfTE8_zJzURXu
 
 Examples of productionized repos are [here](https://github.com/ticdat/tts_diet), [here](https://github.com/ticdat/tts_netflow_a) and [here](https://github.com/ticdat/tts_netflow_b).
 
-Single file examples are all under [here](https://github.com/ticdat/ticdat/tree/master/examples). I use single file examples as a convenience. It's easy to create a productionized repo from an `import` friendly like [this](https://github.com/ticdat/ticdat/blob/master/examples/gurobipy/diet/diet.py).
+Single file examples are all under [here](https://github.com/ticdat/ticdat/tree/master/examples). I use single file examples as a convenience. It's easy to create a productionized repo from an `import` friendly such as [this](https://github.com/ticdat/ticdat/blob/master/examples/gurobipy/diet/diet.py) or [this](https://github.com/ticdat/ticdat/blob/master/examples/gurobipy/netflow/netflow_pd.py).
+
+Note that examples made with `TicDatFactory` will render the data tables in dict-of-dict format. If you want your solve function to see data tables as `pandas.DataFrame` objects, then use `PanDatFactory`. That said, a client programmer of a `TicDatFactory` example can still pass data `pandas.DataFrame` tables, as demonstrated [here](https://github.com/ticdat/ticdat/blob/master/examples/gurobipy/netflow/netflow_other_data_sources.ipynb).
+
+
 
 [Here](https://github.com/ticdat/ticdat/blob/master/examples/expert_section/notebooks/enhancing_gurobi_optimods_with_ticdat.ipynb) is the notebook critical of `gurobi_optimods` (love = perpetual criticism).  
 
