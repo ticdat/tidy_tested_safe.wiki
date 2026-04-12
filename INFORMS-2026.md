@@ -8,7 +8,7 @@ Single file examples are all under [here](https://github.com/ticdat/ticdat/tree/
 
 Note that examples made with `TicDatFactory` will render the data tables in dict-of-dict format. If you want your solve function to see data tables as `pandas.DataFrame` objects, then use `PanDatFactory`. That said, a client programmer (aka Acme Bob) of a `TicDatFactory` example can still pass data `pandas.DataFrame` tables, as demonstrated [here](https://github.com/ticdat/ticdat/blob/master/examples/gurobipy/netflow/netflow_other_data_sources.ipynb). 
 
-`TicDatFactory` and `PanDatFactory` are very similar to each other from the perspective of a client programmer. Duplicate row checks are handled slightly differently, but its largely a matter of taste as to which you choose. If you're looking for a thin, shim library sits on top of `pandas` and facilitates data organization and validation, then use `PanDatFactory`.
+`TicDatFactory` and `PanDatFactory` are very similar to each other from the perspective of a client programmer. Duplicate row checks are handled slightly differently). Its largely a matter of taste as to which you choose. If you're looking for a thin, shim library sits on top of `pandas` and facilitates data organization and validation, then use `PanDatFactory`.
 
 
 
